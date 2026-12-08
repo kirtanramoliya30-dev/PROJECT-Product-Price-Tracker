@@ -1,0 +1,4 @@
+PRODUCT_NAME = "Casio CDP-S110BK"
+ASIN = "B091G1HSH2"
+TARGET_PRICE = 33000
+CSV_FILE = "data/piano_prices.csv"
